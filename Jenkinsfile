@@ -11,7 +11,7 @@ pipeline {
         stage('Test') {
             steps {
                 withMaven {
-                    sh "mvn clean test -Dbase.uri=${USER_SERVICE_URI}"
+                    sh "mvn clean test -Dbase.uri=${SCHEDULER_SERVICE_URI}"
                 }
             }
         }
